@@ -49,7 +49,7 @@ My work spans frontend development, backend architecture, media processing, clou
 
 ## Connect
 
-- Portfolio *(coming soon)*
+- Portfolio - https://eidos.buzz
 - LinkedIn — https://linkedin.com/in/niraj-karde
 - LeetCode — https://leetcode.com/u/karde_niraj
 - Email — neeraj.karde01@gmail.com
